@@ -1,0 +1,43 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "罗盘视频下载助手"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "enabled": true,
+        "id": "ua_rules",
+        "path": "rules.json"
+      }
+    ]
+  },
+  "description": "抖音电商运营竞品素材采集工具：粘贴链接保存视频原片，罗盘榜单批量下载与数据导出开发中。",
+  "host_permissions": [
+    "https://v.douyin.com/*",
+    "https://www.douyin.com/*",
+    "https://www.iesdouyin.com/*",
+    "https://aweme.snssdk.com/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "罗盘视频下载助手",
+  "permissions": [
+    "downloads",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "version": "0.2.0"
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>罗盘视频下载助手</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>罗盘视频下载助手 <span class="ver">v0.2</span></h1>
+    <p class="sub">粘贴抖音链接，下载无水印原片</p>
+  </header>
+
+  <textarea id="input" rows="3" placeholder="粘贴抖音分享链接，例如：&#10;https://v.douyin.com/xxxx/&#10;也可以直接粘贴 douyin.com/video/xxx 链接或作品 ID"></textarea>
+
+  <div class="row">
+    <button id="parseBtn" class="primary">解析</button>
+    <button id="pasteBtn" class="ghost">从剪贴板粘贴</button>
+  </div>
+
+  <p id="status" class="status"></p>
+
+  <section id="result" class="hidden">
+    <div class="meta">
+      <img id="cover" alt="封面">
+      <div class="info">
+        <div id="author" class="author"></div>
+        <div id="desc" class="desc"></div>
+        <div id="duration" class="duration"></div>
+      </div>
+    </div>
+    <label class="quality-label">画质
+      <select id="quality"></select>
+    </label>
+    <button id="downloadBtn" class="primary wide">下载视频</button>
+  </section>
+
+  <section id="historyWrap" class="hidden">
+    <div class="history-head">
+      <span>最近下载</span>
+      <button id="clearHistory" class="linklike">清空</button>
+    </div>
+    <ul id="history"></ul>
+  </section>
+
+  <footer>只取 play_addr 无水印源 · 罗盘榜单批量功能开发中</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
